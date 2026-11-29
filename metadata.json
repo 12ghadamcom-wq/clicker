@@ -1,0 +1,6 @@
+{
+  "name": "کلیک اتوماتیک",
+  "description": "برنامه کلیک اتوماتیک با تنظیم دقیق ساعت، فاصله زمانی میلی‌ثانیه‌ای و ویجت کناری انتخاب محل کلیک",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
